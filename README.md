@@ -58,11 +58,11 @@ rainy,75.0,80.0,false,yes
 
 Employee Data
 
-![alt text](screenshots/employee.png)
+<img width="1453" height="866" alt="image" src="https://github.com/user-attachments/assets/6ca59b39-962d-4f61-99e3-b090ed8baa5d" />
 
 Weather Data
 
-![alt text](screenshots/weather.png)
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/17d3dc02-8630-432c-98a3-8a2cd7a5983c" />
 
 ### PREPROCESSING
 ### Procedure:
