@@ -102,7 +102,7 @@ Weather Data
 
 ### OUTPUT:
 
-![alt text](screenshots/weather-remove.png)
+<img width="1228" height="738" alt="image" src="https://github.com/user-attachments/assets/aae863e2-9bec-4b50-a9e9-ad9c6053c5bf" />
 
 ### Normalize -> Pre-Processing Technique:
 
@@ -120,7 +120,7 @@ Weather Data
 
 ### OUTPUT:
 
-![alt text](screenshots/weather-normalizew.png)
+<img width="1234" height="736" alt="image" src="https://github.com/user-attachments/assets/01128606-f9b5-4c36-bf2b-49a0dce3f0f2" />
 
 ### RESULT: 
   Thus the program for generating employee and weather datasets has been developed, and preprocessing has been accomplished successfully.
