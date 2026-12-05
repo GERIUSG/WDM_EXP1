@@ -84,7 +84,7 @@ Weather Data
 
 ### OUTPUT:
 
-![alt text](screenshots/weather-add.png)
+<img width="1234" height="746" alt="image" src="https://github.com/user-attachments/assets/674c2124-ff55-4339-8093-580b51281dd6" />
 
 ### 2) Remove -> Pre-Processing Technique:
 
